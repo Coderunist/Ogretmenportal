@@ -1,0 +1,562 @@
+{
+  "portalTitle": "Selcuk KIZIL Ortaokul Portalı",
+  "academicTerm": "2026–2027 Eğitim Öğretim Yılı · Ortaokul",
+  "students": [
+    {
+      "id": "stu-1",
+      "studentNo": "101",
+      "firstName": "Zeynep",
+      "lastName": "Kaya",
+      "maskedName": "Zeynep K.***"
+    },
+    {
+      "id": "stu-2",
+      "studentNo": "102",
+      "firstName": "Emirhan",
+      "lastName": "Yılmaz",
+      "maskedName": "Emirhan Y.***"
+    },
+    {
+      "id": "stu-3",
+      "studentNo": "103",
+      "firstName": "Elif",
+      "lastName": "Arslan",
+      "maskedName": "Elif A.***"
+    },
+    {
+      "id": "stu-4",
+      "studentNo": "104",
+      "firstName": "Kerem",
+      "lastName": "Demir",
+      "maskedName": "Kerem D.***"
+    },
+    {
+      "id": "stu-5",
+      "studentNo": "105",
+      "firstName": "Defne",
+      "lastName": "Şahin",
+      "maskedName": "Defne Ş.***"
+    },
+    {
+      "id": "stu-6",
+      "studentNo": "106",
+      "firstName": "Yusuf",
+      "lastName": "Bulut",
+      "maskedName": "Yusuf B.***"
+    },
+    {
+      "id": "stu-7",
+      "studentNo": "107",
+      "firstName": "Azra",
+      "lastName": "Çelik",
+      "maskedName": "Azra Ç.***"
+    },
+    {
+      "id": "stu-8",
+      "studentNo": "108",
+      "firstName": "Arda",
+      "lastName": "Öztürk",
+      "maskedName": "Arda Ö.***"
+    },
+    {
+      "id": "stu-9",
+      "studentNo": "109",
+      "firstName": "Ecrin",
+      "lastName": "Taşdemir",
+      "maskedName": "Ecrin T.***"
+    },
+    {
+      "id": "stu-10",
+      "studentNo": "110",
+      "firstName": "Mustafa",
+      "lastName": "Mert",
+      "maskedName": "Mustafa M.***"
+    }
+  ],
+  "weeks": [
+    {
+      "id": "week-1",
+      "weekNumber": 1,
+      "title": "1. Hafta",
+      "dateRange": "7 – 11 Aralık 2026",
+      "homeworkTopic": "Algoritma Akış Şemaları Çalışma Kağıdı",
+      "records": {
+        "stu-1": {
+          "studentId": "stu-1",
+          "homework": "yapildi",
+          "homeworkNote": "Özenli çalışma",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-2": {
+          "studentId": "stu-2",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-3": {
+          "studentId": "stu-3",
+          "homework": "eksik",
+          "homeworkNote": "Son 2 soru eksik",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "gec",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-4": {
+          "studentId": "stu-4",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-5": {
+          "studentId": "stu-5",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-6": {
+          "studentId": "stu-6",
+          "homework": "yapilmadi",
+          "homeworkNote": "Mazeret bildirildi",
+          "attendance": {
+            "pzt": "var",
+            "sal": "yok",
+            "car": "yok",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-7": {
+          "studentId": "stu-7",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-8": {
+          "studentId": "stu-8",
+          "homework": "eksik",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "izinli"
+          }
+        },
+        "stu-9": {
+          "studentId": "stu-9",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-10": {
+          "studentId": "stu-10",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        }
+      }
+    },
+    {
+      "id": "week-2",
+      "weekNumber": 2,
+      "title": "2. Hafta",
+      "dateRange": "14 – 18 Aralık 2026",
+      "homeworkTopic": "Blok Kodlama ile Döngüler Uygulaması",
+      "records": {
+        "stu-1": {
+          "studentId": "stu-1",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-2": {
+          "studentId": "stu-2",
+          "homework": "eksik",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "gec",
+            "cum": "var"
+          }
+        },
+        "stu-3": {
+          "studentId": "stu-3",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-4": {
+          "studentId": "stu-4",
+          "homework": "yapildi",
+          "homeworkNote": "Proje erken teslim edildi",
+          "attendance": {
+            "pzt": "izinli",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-5": {
+          "studentId": "stu-5",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-6": {
+          "studentId": "stu-6",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-7": {
+          "studentId": "stu-7",
+          "homework": "bekliyor",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "yok"
+          }
+        },
+        "stu-8": {
+          "studentId": "stu-8",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-9": {
+          "studentId": "stu-9",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-10": {
+          "studentId": "stu-10",
+          "homework": "eksik",
+          "homeworkNote": "Uygulama ekran görüntüsü eklenecek",
+          "attendance": {
+            "pzt": "var",
+            "sal": "gec",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        }
+      }
+    },
+    {
+      "id": "week-3",
+      "weekNumber": 3,
+      "title": "3. Hafta",
+      "dateRange": "21 – 25 Aralık 2026",
+      "homeworkTopic": "Güvenli İnternet ve Dijital Vatandaşlık Sunumu",
+      "records": {
+        "stu-1": {
+          "studentId": "stu-1",
+          "homework": "yapildi",
+          "homeworkNote": "Sunum hazır",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-2": {
+          "studentId": "stu-2",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-3": {
+          "studentId": "stu-3",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-4": {
+          "studentId": "stu-4",
+          "homework": "bekliyor",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-5": {
+          "studentId": "stu-5",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "gec",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-6": {
+          "studentId": "stu-6",
+          "homework": "eksik",
+          "homeworkNote": "Kaynakça eklenecek",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-7": {
+          "studentId": "stu-7",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-8": {
+          "studentId": "stu-8",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-9": {
+          "studentId": "stu-9",
+          "homework": "bekliyor",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "izinli",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        },
+        "stu-10": {
+          "studentId": "stu-10",
+          "homework": "yapildi",
+          "homeworkNote": "",
+          "attendance": {
+            "pzt": "var",
+            "sal": "var",
+            "car": "var",
+            "per": "var",
+            "cum": "var"
+          }
+        }
+      }
+    }
+  ],
+  "games": [
+    {
+      "id": "game-1",
+      "title": "Code.org Kodlama Saati",
+      "url": "https://studio.code.org/courses",
+      "category": "Kodlama",
+      "description": "Blok tabanlı algoritma ve problem çözme etkinlikleri.",
+      "createdAt": "2026-12-10T09:00:00.000Z"
+    },
+    {
+      "id": "game-2",
+      "title": "Scratch Etkileşimli Atölye",
+      "url": "https://scratch.mit.edu/explore/projects/games",
+      "category": "Tasarım",
+      "description": "Kendi eğitsel oyun ve animasyonlarınızı geliştirin.",
+      "createdAt": "2026-12-12T10:30:00.000Z"
+    },
+    {
+      "id": "game-3",
+      "title": "Wordwall Türkçe & Mantık",
+      "url": "https://wordwall.net/tr/community",
+      "category": "Zeka Oyunu",
+      "description": "Kelime eşleştirme, hızlı soru-cevap ve mantık oyunları.",
+      "createdAt": "2026-12-15T14:15:00.000Z"
+    }
+  ],
+  "lessonPlans": [
+    {
+      "id": "plan-1",
+      "weekNumber": 2,
+      "dateRange": "14 – 18 Aralık 2026",
+      "subject": "Bilişim Teknolojileri ve Yazılım",
+      "topic": "Döngü Yapıları ve Tekrarlanan İşlemler",
+      "objectives": "Bir problemin çözümünde tekrarlanan adımları fark eder; döngü bloklarını kullanarak kısa ve anlaşılır algoritmalar kurar.",
+      "activities": "1. Günlük hayattan döngü örnekleri (10 dk)\n2. Etkileşimli labirent görevi uygulaması (20 dk)\n3. Sınıf içi değerlendirme ve ödev yönergesi (10 dk)",
+      "notes": "Uygulama sırasında öğrencilerin en az iki farklı çözüm yolu denemesi teşvik edilecek.",
+      "attachmentUrl": "https://studio.code.org/courses",
+      "createdAt": "2026-12-13T16:00:00.000Z"
+    },
+    {
+      "id": "plan-2",
+      "weekNumber": 3,
+      "dateRange": "21 – 25 Aralık 2026",
+      "subject": "Bilişim Teknolojileri ve Yazılım",
+      "topic": "Dijital Vatandaşlık, Gizlilik ve Güvenli Şifre Oluşturma",
+      "objectives": "Kişisel verilerin korunmasının önemini kavrar; güçlü şifre oluşturma ilkelerini uygular ve dijital ortamda etik kurallara uyar.",
+      "activities": "1. Kısa vaka analizi: Dijital ayak izi nedir? (10 dk)\n2. Güçlü şifre atölyesi ve sınıf tartışması (20 dk)\n3. Haftalık ödev ve sunum hazırlığı (10 dk)",
+      "notes": "Öğrenci soyisimlerinin dijital ortamlarda gizlenmesi konusu portal üzerinden örneklendirilecek.",
+      "attachmentUrl": "",
+      "createdAt": "2026-12-20T18:30:00.000Z"
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-1",
+      "title": "Algoritma ve Akış Şeması Özet Kılavuzu",
+      "category": "Ders Notu",
+      "description": "Temel akış şeması sembolleri, karar yapıları ve örnek çözümler.",
+      "url": "https://eba.gov.tr",
+      "createdAt": "2026-12-08T11:00:00.000Z"
+    },
+    {
+      "id": "res-2",
+      "title": "Dijital Güvenlik ve Etik Kullanım Çalışma Kağıdı",
+      "category": "Çalışma Kağıdı",
+      "description": "3. hafta konusu için değerlendirme soruları ve örnek olaylar.",
+      "url": "https://www.guvenliweb.org.tr",
+      "createdAt": "2026-12-18T13:20:00.000Z"
+    },
+    {
+      "id": "res-3",
+      "title": "Türk Edebiyatı Seçme Okuma Listesi",
+      "category": "Okuma",
+      "description": "Dönem boyu önerilen hikâye ve roman seçkisi.",
+      "url": "https://www.tdk.gov.tr",
+      "createdAt": "2026-12-19T09:45:00.000Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "title": "Ortaokul Sınıf Portalımıza Hoş Geldiniz",
+      "content": "Sevgili ortaokul öğrencilerimiz, haftalık ödev durumunuzu, devamsızlık kayıtlarınızı, ders planlarımızı ve kaynaklarımızı bu portal üzerinden düzenli olarak takip edebilirsiniz. Sol taraftaki Oyun Alanı bölümünden derslerimize uygun eğitsel oyunlara ulaşabilirsiniz.",
+      "category": "Duyuru",
+      "pinned": true,
+      "createdAt": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "id": "note-2",
+      "title": "3. Hafta Sunum Teslim Hatırlatması",
+      "content": "Dijital Vatandaşlık konulu kısa sunumlarınızı Cuma günü ders saatine kadar tamamlamanız gerekmektedir. Eksik ödevleri olan öğrencilerimiz kaynaklar bölümündeki çalışma kağıdından yararlanabilir.",
+      "category": "Mesaj",
+      "pinned": false,
+      "createdAt": "2026-12-21T08:30:00.000Z"
+    }
+  ],
+  "updatedAt": "2026-12-22T20:44:53.674Z"
+}
